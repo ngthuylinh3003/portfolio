@@ -90,7 +90,7 @@ const CONTENT = {
   ],
 
   /* examples of games analyzed · logo: a key from assets/games (see js/gamelogos.js) or an image link · store: Google Play link */
-  gamesNote: "13 examples · 20+ analyzed",
+  gamesNote: "14 examples · 20+ analyzed",
   games: [
     { name: "Dreamy Sticker: Room Decor", genre: "Casual", logo: "dreamy-sticker", store: "https://play.google.com/store/apps/details?id=com.sticker.decor.dream.room", color: "#F2A7B4" },
     { name: "Ragdoll Battle: Punch Hero", genre: "Simulation", logo: "ragdoll-battle", store: "https://play.google.com/store/apps/details?id=com.somia.onepunch.ragdoll.battle", color: "#9FC3E8" },
@@ -104,7 +104,8 @@ const CONTENT = {
     { name: "Obby Master: Survival Parkour", genre: "Action", logo: "blox-survival", store: "https://play.google.com/store/apps/details?id=com.blox.survival.runner.obby.parkour", color: "#9FC3E8" },
     { name: "Mukbang ASMR: Livestream Party", genre: "Simulation", logo: "mukbang-asmr", store: "https://play.google.com/store/apps/details?id=com.somia.mukbang.asmr.diy.live.party", color: "#F2A7B4" },
     { name: "Tricky Brain: Annoying Puzzle", genre: "Puzzle", logo: "tricky-brain", store: "https://play.google.com/store/apps/details?id=com.tricky.brain.annoying.puzzle.prank.master", color: "#F5C46B" },
-    { name: "Obby World: Parkour Escape", genre: "Adventure", logo: "tsunami-survival", store: "https://play.google.com/store/apps/details?id=com.metax.tsunami.survival.climbescape.run", color: "#8FB573" }
+    { name: "Obby World: Parkour Escape", genre: "Adventure", logo: "tsunami-survival", store: "https://play.google.com/store/apps/details?id=com.metax.tsunami.survival.climbescape.run", color: "#8FB573" },
+    { name: "KPOP Sandbox Battle Playground", genre: "Simulation", logo: "kpop-sandbox", store: "https://play.google.com/store/apps/details?id=com.somia.kpop.ragdoll.sandbox", color: "#B8A6E6" }
   ],
 
   /* steps = the bullets shown under "Strategy & result" · metric = the badge */
